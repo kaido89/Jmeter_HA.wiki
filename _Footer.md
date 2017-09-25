@@ -1,1 +1,1 @@
-Copyright @ kaido89
+Like @ _ @ kaido89
