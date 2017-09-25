@@ -14,8 +14,13 @@ It was originally designed for testing Web Applications but has since expanded t
 <li>Jenkins on all machines<br></li>
 </ul>
 
-<h4>Instalation Steps:</h4>
+<h4>Installation Steps:</h4>
 
 <h5>1-Installation of Jenkins on all PCS: <a href="https://github.com/kaido89/Jmeter-HA/wiki/Installation-Jenkins">Link</a></h5>
 
 <h5>2-Installation of Gitlab on one of the PCS (In my case: on Slave 2 Centos): <a href="https://github.com/kaido89/Jmeter-HA/wiki/Installation-Gitlab">Link</a><br></h5>
+
+<h5>3-Installation of Jmeter Slaves and Master: <a href="https://github.com/kaido89/Jmeter-HA/wiki/4.-Install-Jmeter">Link</a><br></h5>
+
+<h5>4-Configure the Network (SSH): <a href="https://github.com/kaido89/Jmeter-HA/wiki/5.-Configure-the-Network">Link</a><br></h5>
+
